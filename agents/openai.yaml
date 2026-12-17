@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文科研汇报与答辩"
+  short_description: "把研究讲清楚，核对论文图表，改写组会和答辩 PPT，准备逐页讲稿"
+  default_prompt: "请用 $research-talk-zh 把这份材料整理成 15 分钟的中文组会 PPT，逐页核对图表和结论，写出我能自然讲出来的备注。"
