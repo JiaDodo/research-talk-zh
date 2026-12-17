@@ -4,22 +4,20 @@
 
 ## 在服务器安装
 
-需要 Git。私有仓库需先为服务器配置有权访问本仓库的 GitHub SSH 密钥，或使用已登录的 HTTPS 凭据。
+需要 Git。本仓库公开，使用以下 HTTPS 命令即可拉取，无需配置 GitHub 认证。
 
 安装到个人技能目录：
 
 ```bash
 mkdir -p ~/.agents/skills
-git clone git@github.com:JiaDodo/research-talk-zh.git ~/.agents/skills/research-talk-zh
+git clone https://github.com/JiaDodo/research-talk-zh.git ~/.agents/skills/research-talk-zh
 ```
-
-若服务器使用 HTTPS 认证，将克隆地址替换为 `https://github.com/JiaDodo/research-talk-zh.git`。
 
 也可在项目根目录安装：
 
 ```bash
 mkdir -p .agents/skills
-git clone git@github.com:JiaDodo/research-talk-zh.git .agents/skills/research-talk-zh
+git clone https://github.com/JiaDodo/research-talk-zh.git .agents/skills/research-talk-zh
 ```
 
 安装后，在目标项目新开 Codex 会话，使用示例：
